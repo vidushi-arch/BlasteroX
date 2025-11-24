@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>BlasteroX v6.1</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="gameRoot">
+    <div id="hud">
+      <div id="scoreBox" role="status" aria-live="polite">Score: <span id="score">0</span></div>
+      <div id="hudRight">
+        <div id="wave">Wave: <span id="waveNum">0</span></div>
+        <div id="achv">Achievements: <span id="achCount">0</span></div>
+        <button id="pauseBtn" aria-label="Pause game">Pause</button>
+        <button id="muteBtn" aria-label="Toggle sound">🔊</button>
+      </div>
+    </div>
+
+    <div id="canvasWrap">
+      <canvas id="gameCanvas" width="900" height="600" aria-label="BlasteroX canvas"></canvas>
+
+      <div id="menuOverlay" class="overlay">
+        <h1>BlasteroX</h1>
+        <div class="menuButtons">
+          <button id="playBtn">Play</button>
+          <button id="instrBtn">Instructions</button>
+          <button id="leaderBtn">Leaderboard</button>
+        </div>
+      </div>
+
+      <div id="instrOverlay" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Instructions">
+        <h2>Instructions</h2>
+        <div id="instrText">
+          <p>Move: ← → or A/D (Keyboard). On mobile use touch pads or drag near ship.</p>
+          <p>Fire: Space, Mouse click, or FIRE button.</p>
+          <p>Collect power-ups: shield, double, rapid, extra life.</p>
+        </div>
+        <button id="instrClose">Close</button>
+      </div>
+
+      <div id="leaderOverlay" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Leaderboard">
+        <h2>Leaderboard (local)</h2>
+        <pre id="leaderData">No scores yet</pre>
+        <div class="leaderControls">
+          <button id="exportLeader">Export</button>
+          <button id="importLeader">Import</button>
+          <input type="file" id="importFile" style="display:none" accept=".json" />
+        </div>
+        <button id="leaderClose">Close</button>
+      </div>
+
+      <div id="endOverlay" class="overlay hidden">
+        <h2>Game Over</h2>
+        <p>Score: <span id="finalScore">0</span></p>
+        <p>High Score: <span id="highScore">0</span></p>
+        <button id="restartBtn">Restart</button>
+        <button id="menuBtn">Main Menu</button>
+      </div>
+    </div>
+
+    <div id="touchControls" aria-hidden="false">
+      <button id="leftPad" class="touchBtn" aria-label="Move left">◀</button>
+      <button id="rightPad" class="touchBtn" aria-label="Move right">▶</button>
+      <button id="fireBtn" class="touchBtn fire" aria-label="Fire">FIRE</button>
+    </div>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>

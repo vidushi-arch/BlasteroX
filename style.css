@@ -1,0 +1,14 @@
+:root{--bg:#050824;--panel:#071033;--accent:#30f0ff;--accent2:#ff6ad5;--glass:rgba(255,255,255,0.04);}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,#001025 0%, #050824 100%);color:#fff;font-family:Inter,system-ui,Arial}
+#gameRoot{display:flex;flex-direction:column;align-items:center;padding:12px}
+#canvasWrap{position:relative;width:100%;max-width:1000px;aspect-ratio:3/2}
+canvas{width:100%;height:100%;border-radius:8px;display:block;background:transparent}
+.overlay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(180deg,rgba(0,0,0,0.55),rgba(0,0,0,0.6));border-radius:8px;padding:12px}
+.hidden{display:none}
+.menuButtons{display:flex;gap:12px;margin-top:12px}
+button{padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:rgba(255,255,255,0.03);color:#fff;cursor:pointer}
+#hud{width:100%;max-width:1000px;display:flex;justify-content:flex-end;gap:8px;align-items:center}
+#scoreBox{background:var(--panel);padding:8px 12px;border-radius:10px;margin-right:12px}
+.touchBtn{background:rgba(255,255,255,0.03);padding:10px 14px;border-radius:10px;border:none;color:#fff}
+.touchBtn.fire{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#001}
+.leaderControls{display:flex;gap:8px;align-items:center;margin-top:8px}
